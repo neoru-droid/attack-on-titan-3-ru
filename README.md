@@ -44,9 +44,9 @@
 
 - v1.0: первый выпуск перевода полной версии Attack on Titan 3 / A.O.T. 3, плотный кириллический шрифт, именные плашки персонажей, карточки обучения и боевые баннеры.
 
-## Обратная связь и правки перевода
+## Обратная связь
 
-Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или неточность - пишите в [Issues](https://github.com/neoru-droid/attack-on-titan-3-ru/issues), поправлю.
+Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/bb4c7268-094f-488d-ba9f-410236355b59?utm_source=github&utm_medium=readme_feedback&utm_campaign=attack-on-titan-3) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/attack-on-titan-3-ru/issues/new?template=translation_fix.md), поправлю.
 Исходный словарь перевода открыт в [`translations/ru_tables.json`](translations/ru_tables.json) под лицензией MIT - правку можно предложить через Pull Request прямо в браузере на GitHub. Авторов принятых разборов и PR указываю в истории обновлений.
 
 ## Другие бесплатные русификаторы
